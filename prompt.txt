@@ -1,0 +1,9 @@
+Build entry 1 for make.fun bounty "One Line: The Funniest Excuse for Being Late" (slug u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64) and STOP before bundling/submitting.
+Free bounty, pot $2 top 5, deadline 2026-12-14T09:00:00Z, blind rounds.
+GitHub-backed YES: repo_url + commit_sha required; public repo named exactly the slug, About homepage = bounty URL, topic makefun, README badges + bounty link before submit.
+Judge z-ai/glm-5.3-flash pairwise margin 1-5 both orders; criteria: one funny late excuse, punchline in 2 seconds, specific absurd details, surprising deadpan, shorter/cleaner; aim 90-150 chars.
+Gate: program writes /output/entry.txt UTF-8 1-200 chars, not only whitespace; main.py must write that file.
+Generate candidates with gen-lines.py (TokenRouter) plus own lines, fresh reviewer blind-judges shuffled pool, build only from the winning line, record margin.
+Kit init --license MIT --keypair ~/workspace/makefun/makefun-keypair.json as first command in repo (anchor before any write).
+Write all files yourself, write -> run -> EDIT -> run -> byte-identical check -> commit, push to GitHub, verify About/topic/badges.
+Report winning line + char count, blind-judge margin both directions, commit SHAs, repo URL, kit/repo paths. Do not bundle, check, or submit.
